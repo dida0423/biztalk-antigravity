@@ -1,0 +1,8 @@
+.env
+.venv/
+.git/
+.agents/
+__pycache__/
+*.pyc
+plans/
+test_results/
