@@ -125,4 +125,7 @@ uvicorn main:app --reload --port 8000
 
 #### 4.3. 프론트엔드 확인
 - `frontend/index.html`은 `http://localhost:8000` 으로 확인합니다. 
----
+
+### H. Plan 수립한 결과를 plans/ 폴더에 md 형식으로 저장하세요.
+* 단계별 구현을 요청하면 먼저 단계별 plan markdown 문서를 @plans/ 폴더 아래에 작성하세요.
+* plan을 먼저 작성하고 반드시 확인을 받으세요.
